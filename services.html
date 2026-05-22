@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Stacks | D Partner Tech Solutions</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specialized page layout parameters for the Services Matrix */
+        .services-hero {
+            padding: 140px 24px 60px 24px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(0, 162, 255, 0.05) 0%, transparent 100%);
+        }
+        
+        .filter-container {
+            max-width: var(--max-width-limit);
+            margin: 0 auto 40px auto;
+            padding: 0 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .search-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 14px 20px 14px 46px;
+            background: var(--bg-surface);
+            border: 1px solid var(--border-glow);
+            border-radius: 12px;
+            color: var(--text-pure);
+            font-size: 15px;
+            outline: none;
+            transition: var(--transition-smooth);
+        }
+
+        .search-input:focus {
+            border-color: var(--brand-blue);
+            box-shadow: 0 0 15px rgba(0, 162, 255, 0.15);
+        }
+
+        .search-wrapper i {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-atmospheric);
+            font-size: 20px;
+        }
+
+        .filter-tags {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .tag-btn {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-glow);
+            color: var(--text-atmospheric);
+            padding: 8px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 700;
+            transition: var(--transition-smooth);
+        }
+
+        .tag-btn:hover, .tag-btn.active {
+            background: rgba(0, 162, 255, 0.1);
+            color: var(--brand-blue);
+            border-color: var(--brand-blue);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            max-width: var(--max-width-limit);
+            margin: 0 auto 80px auto;
+            padding: 0 24px;
+        }
+
+        .service-node {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-glow);
+            border-radius: 16px;
+            padding: 32px;
+            transition: var(--transition-smooth);
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .service-node:hover {
+            transform: translateY(-4px);
+            border-color: rgba(153, 204, 51, 0.3);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .icon-box {
+            width: 54px;
+            height: 54px;
+            background: rgba(0, 162, 255, 0.06);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(0, 162, 255, 0.15);
+        }
+
+        .icon-box i {
+            font-size: 28px;
+            color: var(--brand-blue);
+        }
+
+        .service-node:hover .icon-box {
+            background: rgba(153, 204, 51, 0.1);
+            border-color: var(--brand-lime);
+        }
+
+        .service-node:hover .icon-box i {
+            color: var(--brand-lime);
+        }
+
+        .service-node h4 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-pure);
+        }
+
+        .service-node p {
+            color: var(--text-atmospheric);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin-top: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+        }
+
+        .feature-list li {
+            font-size: 13px;
+            color: var(--text-shield);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .feature-list li i {
+            color: var(--brand-lime);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-identity">
+                <img src="c3493325-24d3-44e7-8b3a-8c547de5579c_20250420_185020_0000.jpg" alt="D Partner Tech Logo" class="brand-logo" onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=100'">
+                <div class="brand-text">
+                    <h1>D PARTNER TECH</h1>
+                    <span>INTELLIGENT INNOVATION</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home Hub</a>
+                <a href="services.html" class="nav-link active">Our Stacks</a>
+                <a href="contact.html" class="nav-link">Connect Portal</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="services-hero">
+        <div class="hero-container">
+            <span class="hero-badge"><i class="bx bx-cog"></i> Capabilities Matrix</span>
+            <h2 class="hero-title">Our Full-Tier <span>Capabilities</span></h2>
+            <p class="hero-tagline">Explore our highly integrated engineering divisions. We combine internal software development proficiency with physical systems architecture and an elite external partner network.</p>
+        </div>
+    </section>
+
+    <div class="filter-container">
+        <div class="search-wrapper">
+            <i class="bx bx-search-alt"></i>
+            <input type="text" id="serviceSearch" class="search-input" placeholder="Search operational matrices (e.g., Database, Inventory, Router)...">
+        </div>
+        <div class="filter-tags">
+            <button class="tag-btn active" data-filter="all">Complete Ecosystem</button>
+            <button class="tag-btn" data-filter="software">Software & AI</button>
+            <button class="tag-btn" data-filter="hardware">Systems & Hardware</button>
+            <button class="tag-btn" data-filter="procurement">Procurement & Retail</button>
+            <button class="tag-btn" data-filter="consultancy">Consulting & Networks</button>
+        </div>
+    </div>
+
+    <main class="services-grid" id="servicesGrid">
+        
+        <article class="service-node" data-category="software">
+            <div class="icon-box"><i class="bx bx-code-block"></i></div>
+            <h4>Custom Software Engineering</h4>
+            <p>Architecting robust, role-based desktop applications, specialized management software pipelines, and high-performance cross-platform applications matching precise organizational frameworks.</p>
+            <ul class="feature-list">
+                <li><i class="bx bx-check-circle"></i> VB.NET & Java Business Clients</li>
+                <li><i class="bx bx-check-circle"></i> High-Speed Python Frameworks</li>
+                <li><i class="bx bx-check-circle"></i> Responsive React Systems</li>
+            </ul>
+        </article>
+
+        <article class="service-node" data-category="software">
+            <div class="icon-box"><i class="bx bx-data"></i></div>
+            <h4>Relational Database Engines</h4>
+            <p>Designing secure, highly relational database schemas utilizing enterprise structured query servers to maintain bulletproof transactional logging and absolute asset traceability.</p>
+            <ul class="feature-list">
+                <li><i class="bx bx-check-circle"></i> SQL Server Integration</li>
+                <li><i class="bx bx-check-circle"></i> Connection Optimization Nodes</li>
+                <li><i class="bx bx-check-circle"></i> Redundant Secure Encrypted Backups</li>
+            </ul>
+        </article>
+
+        <article class="service-node" data-category="hardware">
+            <div class="icon-box"><i class="bx bx-chip"></i></div>
+            <h4>Hardware Architecture Diagnostics</h4>
+            <p>Deep-tier component hardware optimization, structural motherboard troubleshooting, corporate system cloning, storage migration operations, and preventive thermal balancing.</p>
+            <ul class="feature-list">
+                <li><i class="bx bx-check-circle"></i> SSD Migration & Drive Cloning</li>
+                <li><i class="bx bx-check-circle"></i> Thermal Maintenance Protocols</li>
+                <li><i class="bx bx-check-circle"></i> High-Speed Storage Allocation</li>
+            </ul>
+        </article>
+
+        <article class="service-node" data-category="hardware">
+            <div class="icon-box"><i class="bx bx-server"></i></div>
+            <h4>Infrastructure Environments</h4>
+            <p>Setting up localized physical server structures, standalone processing computers, backup drive arrays, and high-security amnesic standalone workstations.</p>
+            <ul class="feature-list">
+                <li><i class="bx bx-check-circle"></i> Secure Server Configuration</li>
+                <li><i class="bx bx-check-circle"></i> Virtualization & Sandbox Layers</li>
+                <li><i class="bx bx-check-circle"></i> Network Storage Arrays</li>
+            </ul>
+        </article>
+
+        <article class="service-node" data-category="procurement">
+            <div class="icon-box"><i class="bx bx-cart-add"></i></div>
+            <h4>Tech Procurement & Supply</h4>
+            <p>Direct sourcing, validation, and commercial retail supply of computing rigs, modern storage solutions, specialized enterprise processors, and peripheral configurations.</p>
+            <ul class="feature-list">
+                <li><i class="bx bx-check-circle"></i> Premium Hardwares & Workstations</li>
+                <li><i class="bx bx-check-circle"></i> Solid State & Component Logistics</li>
+                <li><i class="bx bx-check-circle"></i> Budget-Optimized Corporate Bulk Buys</li>
+            </ul>
+        </article>
+
+        <article class="service-node" data-category="consultancy">
+            <div class="icon-box"><i class="bx bx-shield-quarter"></i></div>
+            <h4>Security Auditing & OS Tuning</h4>
+            <p>Hardening terminal deployment environments against network attacks by introducing secure operating systems, sandboxed runtime policies, and robust access controls.</p>
+            <ul class="feature-list">
+                <li><i class="bx bx-check-circle"></i> Ubuntu Environment Stability</li>
+                <li><i class="bx bx-check-circle"></i> Isolated Hypervisor Routing</li>
+                <li><i class="bx bx-check-circle"></i> Operational Privacy Frameworks</li>
+            </ul>
+        </article>
+
+        <article class="service-node" data-category="consultancy">
+            <div class="icon-box"><i class="bx bx-group"></i></div>
+            <h4>Network Project Management</h4>
+            <p>Leveraging our vetted pool of third-party engineering contractors, developers, and field technicians to seamlessly deploy specialized, massive technical payloads on time.</p>
+            <ul class="feature-list">
+                <li><i class="bx bx-check-circle"></i> Skill Outsourcing & Agile Execution</li>
+                <li><i class="bx bx-check-circle"></i> Technical System Overseeing</li>
+                <li><i class="bx bx-check-circle"></i> Enterprise Digital Turnarounds</li>
+            </ul>
+        </article>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>D PARTNER TECH</h3>
+                <p>Engineered to scale enterprise technical performance parameters across software, hardware, and structural consultancy vectors.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>System Links</h4>
+                <a href="index.html">Home Hub</a>
+                <a href="services.html">Our Stacks</a>
+                <a href="contact.html">Connect Portal</a>
+            </div>
+
+            <div class="footer-contact-info">
+                <h4>Communication Nodes</h4>
+                <a href="tel:+254705074141" class="contact-link"><i class="bx bxs-phone-call"></i> Line 1: 0705 074 141</a>
+                <a href="tel:+254708303912" class="contact-link"><i class="bx bxs-phone-call"></i> Line 2: 0708 303 912</a>
+                <a href="mailto:1Davisjuma@gmail.com" class="contact-link"><i class="bx bxs-envelope"></i> 1Davisjuma@gmail.com</a>
+                <a href="https://wa.me/254705074141?text=Hello%20D%20Partner%20Tech%2C%20I%20would%20like%20to%20inquire%20about%20your%20technology%20services." target="_blank" class="contact-link whatsapp-glow">
+                    <i class="bx bxl-whatsapp"></i> Chat via WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="copyrightYear">2026</span> D Partner Tech. All Rights Reserved. Formulating Sustainable Technological Frameworks.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const searchInput = document.getElementById("serviceSearch");
+            const filterButtons = document.querySelectorAll(".tag-btn");
+            const serviceNodes = document.querySelectorAll(".service-node");
+
+            function filterEcosystem() {
+                const searchCriteria = searchInput.value.toLowerCase().trim();
+                const activeTag = document.querySelector(".tag-btn.active").getAttribute("data-filter");
+
+                serviceNodes.forEach(node => {
+                    const nodeCategory = node.getAttribute("data-category");
+                    const textContent = node.textContent.toLowerCase();
+                    
+                    const categoryMatches = (activeTag === "all" || nodeCategory === activeTag);
+                    const searchMatches = (searchCriteria === "" || textContent.includes(searchCriteria));
+
+                    if (categoryMatches && searchMatches) {
+                        node.style.display = "flex";
+                        node.style.opacity = "1";
+                        node.style.transform = "scale(1)";
+                    } else {
+                        node.style.display = "none";
+                        node.style.opacity = "0";
+                    }
+                });
+            }
+
+            filterButtons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    filterButtons.forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+                    filterEcosystem();
+                });
+            });
+
+            searchInput.addEventListener("input", filterEcosystem);
+        });
+    </script>
+</body>
+</html>
