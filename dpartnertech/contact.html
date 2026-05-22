@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connect Portal | D Partner Tech Solutions</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specialized layout parameters for the Streamlined Contact Workspace */
+        .contact-hero {
+            padding: 140px 24px 40px 24px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(153, 204, 51, 0.03) 0%, transparent 100%);
+        }
+
+        .contact-workspace {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: var(--max-width-limit);
+            margin: 0 auto 80px auto;
+            padding: 0 24px;
+        }
+
+        .terminal-box {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-glow);
+            border-radius: 16px;
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .terminal-box h3 {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--text-pure);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .terminal-box h3 i {
+            color: var(--brand-blue);
+        }
+
+        .terminal-box p {
+            color: var(--text-atmospheric);
+            font-size: 15px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        /* Direct Action Button Matrix */
+        .action-channels {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .channel-btn {
+            width: 100%;
+            padding: 16px;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 700;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            transition: var(--transition-smooth);
+            border: 1px solid transparent;
+        }
+
+        .channel-btn.whatsapp-btn {
+            background: #25d366;
+            color: #000000;
+            font-weight: 800;
+        }
+        .channel-btn.whatsapp-btn:hover {
+            background: #20ba5a;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.25);
+            transform: translateY(-2px);
+        }
+
+        .channel-btn.call-btn {
+            background: var(--brand-blue);
+            color: var(--bg-void);
+        }
+        .channel-btn.call-btn:hover {
+            background: var(--brand-blue-hover);
+            box-shadow: 0 6px 20px rgba(0, 162, 255, 0.25);
+            transform: translateY(-2px);
+        }
+
+        .channel-btn.sms-btn {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border-glow);
+            color: var(--text-pure);
+        }
+        .channel-btn.sms-btn:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--text-atmospheric);
+            transform: translateY(-2px);
+        }
+
+        /* Information Panels Right Side */
+        .info-panel {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .info-card {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-glow);
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .info-card h4 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-pure);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-card h4 i {
+            color: var(--brand-lime);
+        }
+
+        .info-card p {
+            color: var(--text-atmospheric);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .contact-workspace {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-identity">
+                <img src="c3493325-24d3-44e7-8b3a-8c547de5579c_20250420_185020_0000.jpg" alt="D Partner Tech Logo" class="brand-logo" onerror="this.src='https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=100'">
+                <div class="brand-text">
+                    <h1>D PARTNER TECH</h1>
+                    <span>INTELLIGENT INNOVATION</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home Hub</a>
+                <a href="services.html" class="nav-link">Our Stacks</a>
+                <a href="contact.html" class="nav-link active">Connect Portal</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="contact-hero">
+        <div class="hero-container">
+            <span class="hero-badge"><i class="bx bx-broadcast"></i> Secure Channels Open</span>
+            <h2 class="hero-title">Initialize Your <span>Technical Request</span></h2>
+            <p class="hero-tagline">Skip the forms and paperwork. Connect directly with our primary engineering desk through any of our instant communication channels below.</p>
+        </div>
+    </section>
+
+    <main class="contact-workspace">
+        
+        <section class="terminal-box">
+            <h3><i class="bx bx-paper-plane"></i> Instant Communication Hub</h3>
+            <p>Click any channel below to immediately trigger an active connection with our team regarding software engineering, system diagnostics, upgrades, or retail hardware procurement.</p>
+            
+            <div class="action-channels">
+                <a href="https://wa.me/254705074141?text=Hello%20D%20Partner%20Tech%2C%20I%20would%20like%20to%20inquire%20about%20your%20technology%20services." target="_blank" class="channel-btn whatsapp-btn">
+                    <i class="bx bxl-whatsapp"></i> Instant WhatsApp Chat
+                </a>
+
+                <a href="tel:+254705074141" class="channel-btn call-btn">
+                    <i class="bx bx-phone"></i> Call Primary Desk (0705 074 141)
+                </a>
+
+                <a href="sms:+254705074141?body=Hello%20D%20Partner%20Tech%2C%20I%20have%20a%20technical%20project%20inquiry." class="channel-btn sms-btn">
+                    <i class="bx bx-comment-detail"></i> Send Direct SMS Message
+                </a>
+            </div>
+        </section>
+
+        <aside class="info-panel">
+            <div class="info-card">
+                <h4><i class="bx bx-map-pin"></i> Base Location Context</h4>
+                <p><b>Headquarters:</b> Kitale, Trans-Nzoia County, Kenya.<br>Our physical infrastructure deployments and hardware diagnostics cover the entire local region.</p>
+            </div>
+
+            <div class="info-card">
+                <h4><i class="bx bx-envelope"></i> Core Transmission Node</h4>
+                <p>Submit complete document tenders, project requirement files, or inventory list requests via our direct communication email channel:</p>
+                <p style="margin-top: 14px;"><a href="mailto:1Davisjuma@gmail.com" style="color: var(--brand-blue); font-weight: 700; text-decoration: none;"><i class="bx bx-envelope"></i> 1Davisjuma@gmail.com</a></p>
+            </div>
+
+            <div class="info-card">
+                <h4><i class="bx bx-time-five"></i> Operational Status</h4>
+                <p>Our digital consulting lines are constantly available. Secondary telephone backup inquiries can be routed via line 2: <a href="tel:+254708303912" style="color: var(--text-shield); text-decoration: none; font-weight: 600;">0708 303 912</a>.</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>D PARTNER TECH</h3>
+                <p>Engineered to scale enterprise technical performance parameters across software, hardware, and structural consultancy vectors.</p>
+            </div>
+            
+            <div class="footer-links-group">
+                <h4>System Links</h4>
+                <a href="index.html">Home Hub</a>
+                <a href="services.html">Our Stacks</a>
+                <a href="contact.html">Connect Portal</a>
+            </div>
+
+            <div class="footer-contact-info">
+                <h4>Communication Nodes</h4>
+                <a href="tel:+254705074141" class="contact-link"><i class="bx bxs-phone-call"></i> Line 1: 0705 074 141</a>
+                <a href="tel:+254708303912" class="contact-link"><i class="bx bxs-phone-call"></i> Line 2: 0708 303 912</a>
+                <a href="mailto:1Davisjuma@gmail.com" class="contact-link"><i class="bx bxs-envelope"></i> 1Davisjuma@gmail.com</a>
+                <a href="https://wa.me/254705074141?text=Hello%20D%20Partner%20Tech%2C%20I%20would%20like%20to%20inquire%20about%20your%20technology%20services." target="_blank" class="contact-link whatsapp-glow">
+                    <i class="bx bxl-whatsapp"></i> Chat via WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="copyrightYear">2026</span> D Partner Tech. All Rights Reserved. Formulating Sustainable Technological Frameworks.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
